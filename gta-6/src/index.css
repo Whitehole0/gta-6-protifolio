@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "GTA Art Deco";
+  src: url("/fonts/GTAArtDeco_Regular-s.p.0imfurdf3f-dg.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GTA Art Deco";
+  src: url("/fonts/GTAArtDeco_Medium-s.p.0doalxf~3yos..woff") format("woff");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GTA Art Deco";
+  src: url("/fonts/GTAArtDeco_Bold-s.p.0yn5.wm39fg.l.woff") format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GTA Art Deco Condensed";
+  src: url("/fonts/GTAArtDeco_CondensedBold-s.p.0t9aeh4uj8z9q.woff") format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GTA Art Deco Condensed";
+  src: url("/fonts/GTAArtDeco_CondensedHeavy-s.p.0ggau.atpfhca.woff") format("woff");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rage Italic";
+  src: url("/fonts/RageItalicStd-s.p.00fd353kbihkf.otf") format("opentype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  font-family: "GTA Art Deco", ui-sans-serif, system-ui, sans-serif;
+  color: #1f2937;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
